@@ -198,3 +198,17 @@
   }, []);
   ```
 </details>
+
+### Views
+<details>
+  <summary>알림</summary>
+
+  ![알림](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/Notify/notifylist.png)
+</details>
+
+
+<details>
+  <summary>읽지 않은 알림</summary>
+
+  ![읽지않은 알림](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/Notify/enabled-notify.png)
+</details>
