@@ -90,3 +90,24 @@ app.post("/confirm", function (req, res) {
 });
   ```
 </details>
+
+
+### Views
+<details>
+  <summary>영역 선택 페이지</summary>
+
+  ![영역 선택 페이지](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/Funds/funds.png)
+</details>
+
+<details>
+  <summary>모금액 모달</summary>
+
+  ![모금액 지정 모달](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/Funds/fund-modal.png)
+</details>
+
+
+<details>
+  <summary>결제창</summary>
+
+  ![후원기금모금 결제창](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/Funds/fund-payment.png)
+</details>
