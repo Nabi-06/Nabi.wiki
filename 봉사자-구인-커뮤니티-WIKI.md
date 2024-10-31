@@ -442,7 +442,7 @@ export default useEditRecruitForm;
 <details>
   <summary>구인글 생성</summary>
 
-  ![생성 페이지]()
+  ![생성 페이지](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/Recruits/createRecruit.png)
 </details>
 
 <details>
