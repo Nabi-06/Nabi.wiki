@@ -428,3 +428,19 @@ export default useEditRecruitForm;
 </details>
 
 
+### Views
+<details>
+  <summary>상태별 구인글</summary>
+
+  ![신청하지 않은 구인글]
+  ![신청하지 않은 구인글]
+</details>
+<details>
+  <summary>구인글 생성</summary>
+
+</details>
+<details>
+  <summary>구인글 신청자 확인 페이지</summary>
+
+</details>
+
