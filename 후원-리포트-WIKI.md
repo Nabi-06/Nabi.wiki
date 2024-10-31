@@ -152,3 +152,10 @@ function IncomeChart() {
   }, []);
   ```
 </details>
+
+### Views
+<details>
+  <summary>리포트 페이지</summary>
+
+  ![리포트 페이지](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/Funds/FundReport.png)
+</details>
