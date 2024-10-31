@@ -432,15 +432,22 @@ export default useEditRecruitForm;
 <details>
   <summary>상태별 구인글</summary>
 
-  ![신청하지 않은 구인글]
-  ![신청하지 않은 구인글]
+  ![신청하지 않은 구인글](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/Recruits/Recruits-notApply.png)
+  ![승인 대기 중인 구인글](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/Recruits/Recruits-pending.png)
+  ![거절된 구인글](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/Recruits/Recruits-rejected.png)
+  ![승인된 구인글](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/Recruits/Recruits-approved.png)
+  ![모집 마감된 구인글](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/Recruits/Recruits-end.png)
 </details>
+
 <details>
   <summary>구인글 생성</summary>
 
+  ![생성 페이지]()
 </details>
+
 <details>
   <summary>구인글 신청자 확인 페이지</summary>
 
+  ![신청자 확인 페이지](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/Recruits/recruitApplies.png)
 </details>
 
