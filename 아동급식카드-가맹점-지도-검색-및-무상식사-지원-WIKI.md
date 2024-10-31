@@ -168,6 +168,12 @@
   ```
 </details>
 
+### Views
+<details>
+  <summary>지도 페이지</summary>
+
+  ![지도 페이지](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/FreeMeals/storemap.png)
+</details>
 
 ## 가맹점 점주의 무상식사 지원
 - 점주인 경우 Header에 무상식사 지원하기 버튼 표시
@@ -300,4 +306,11 @@ function useCreateFreeMealForm() {
 export default useCreateFreeMealForm;
 
   ```
+</details>
+
+### Views
+<details>
+  <summary>무상식사 지원 폼 모달</summary>
+
+  ![무상식사 지원 폼 모달](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/FreeMeals/FreeMeals.png)
 </details>
