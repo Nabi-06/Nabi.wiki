@@ -147,6 +147,19 @@ export default useSignUp;
   ```
 </details>
 
+### Views
+<details>
+  <summary>후원아동 회원가입 페이지</summary>
+
+  ![Recipient SignUp Page](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/Auth/SignUpPage-Recipient.png)
+</details>
+
+<details>
+  <summary>후원자 회원가입 페이지</summary>
+
+  ![Sponsor SignUp Page](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/Auth/SignUpPage-Sponsor.png)
+</details>
+
 ## 로그인
 - supabase의 signInWithPassword 함수를 활용해 로그인 검증
 - 로그인 성공 시 Session 생성 및 메인페이지로 이동
@@ -258,4 +271,12 @@ function useLogIn() {
 export default useLogIn;
 
   ```
+</details>
+
+
+### Views
+<details>
+  <summary>Log-In Page</summary>
+
+  ![LogIn Page](https://github.com/Nabi-06/Nabi/blob/develop/ScreenShots/Views/Auth/LogInPage.png)
 </details>
